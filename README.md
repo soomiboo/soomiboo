@@ -1,6 +1,8 @@
-<img width="736" height="255" alt="Post by @mizisangels · 20 images" src="https://github.com/user-attachments/assets/7468e3c5-8adc-4610-8fbf-3482a615f80d" />
-<img width="1125" height="548" alt="visit straw for more infro" src="https://github.com/user-attachments/assets/9aa8a839-f616-4f07-9546-a9fc5ef2d532" />
-<img width="1920" height="1080" alt="Your paragraph text(2)" src="https://github.com/user-attachments/assets/2351f71d-98dc-4b76-b51b-f0e65fb097be" />
+<img width="733" height="174" alt="quote_lyric_text" src="https://github.com/user-attachments/assets/2734a7b6-099c-4563-97c8-ce4dd155a44f" />
+<img width="1920" height="1080" alt="Your paragraph text(2)" src="https://github.com/user-attachments/assets/f70eb79e-8660-4342-ad81-9ad85a5a952f" />
+<img width="1125" height="548" alt="visit straw for more infro" src="https://github.com/user-attachments/assets/0c7f5b5e-01fa-4767-a323-d1c0b53bc506" />
+
+
 
 
 
